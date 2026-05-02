@@ -1,0 +1,56 @@
+[
+    {
+        "type": "function",
+        "function": {
+            "name": "sum_two_numbers",
+            "description": "This function takes two numbers as input and returns their sum.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "a": {
+                        "type": "number",
+                        "description": "The first number to be added."
+                    },
+                    "b": {
+                        "type": "number",
+                        "description": "The second number to be added."
+                    }
+                },
+                "required": [
+                    "a",
+                    "b"
+                ]
+            }
+        }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "get_time_of_day",
+            "description": "This function takes an hour (0-23) as input and returns the corresponding time of day (morning, afternoon, evening, night).",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "hour": {
+                        "type": "integer",
+                        "description": "The hour of the day (0-23)."
+                    }
+                },
+                "required": [
+                    "hour"
+                ]
+            }
+        }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "get_current_time",
+            "description": "This function returns the current time as a tuple of (hour, minute, second).",
+            "parameters": {
+                "type": "object",
+                "properties": {}
+            }
+        }
+    }
+]
